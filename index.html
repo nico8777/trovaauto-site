@@ -1,22 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TrovaAuto Pro - Sito ufficiale</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e162a">
+  <title>Trova Auto · Ritrova la tua auto parcheggiata</title>
+  <meta name="description" content="Salva il parcheggio con foto e GPS, ritrova l’auto con un percorso guidato e imposta il parchimetro. Scopri Trova Auto per Android.">
+  <link rel="canonical" href="https://nico8777.github.io/trovaauto-site/">
+  <link rel="alternate" hreflang="it" href="https://nico8777.github.io/trovaauto-site/">
+  <link rel="alternate" hreflang="en" href="https://nico8777.github.io/trovaauto-site/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://nico8777.github.io/trovaauto-site/">
+  <link rel="icon" href="assets/trova-auto.webp" type="image/webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trova Auto per Android">
+  <meta property="og:description" content="Salva il parcheggio con una foto e ritrova l’auto con il GPS.">
+  <meta property="og:image" content="https://nico8777.github.io/trovaauto-site/assets/trova-auto.webp">
+  <meta property="og:url" content="https://nico8777.github.io/trovaauto-site/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
 </head>
-<body style="font-family: Arial, sans-serif; margin: 40px;">
-    <h1>TrovaAuto Pro</h1>
-    <p><strong>Sviluppatore:</strong> Nicola La Mattina</p>
-    <p>TrovaAuto Pro è un’app Android che ti aiuta a salvare e ritrovare facilmente la tua auto parcheggiata.</p>
-    
-    <h2>Privacy Policy</h2>
-    <ul>
-        <li><a href="privacy-it.html">Italiano</a></li>
-        <li><a href="privacy-en.html">English</a></li>
-        <li><a href="privacy-de.html">Deutsch</a></li>
-    </ul>
-    
-    <p>Contatti: <a href="mailto:lamattinanicola20@gmail.com">lamattinanicola20@gmail.com</a></p>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inizio">
+        <img src="assets/trova-auto.webp" width="40" height="40" alt="">
+        <span>Trova<span class="brand-accent"> Auto</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="#funzioni">Funzioni</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#contatti">Assistenza</a>
+      </nav>
+      <div class="header-tools">
+        <nav class="language-switch" aria-label="Lingua del sito">
+          <a href="./" hreflang="it" lang="it" aria-label="Italiano" aria-current="page"><span class="flag flag-it" aria-hidden="true"></span>IT</a>
+          <a href="en.html" hreflang="en" lang="en" aria-label="English"><span class="flag flag-en" aria-hidden="true"></span>EN</a>
+        </nav>
+        <a class="header-play" href="https://play.google.com/store/apps/details?id=it.trovaauto"><span class="play-icon" aria-hidden="true"></span> Google Play</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <section class="hero wrap" id="inizio" aria-labelledby="titolo">
+      <div class="hero-copy">
+        <p class="platform">App per Android</p>
+        <h1 id="titolo">Ritrova la<br class="desktop-break"> <span>tua auto.</span></h1>
+        <p class="lead">Scatta una foto, salva il punto GPS e riapri il percorso quando vuoi tornare al parcheggio.</p>
+        <div class="actions">
+          <a class="button button-main" href="https://play.google.com/store/apps/details?id=it.trovaauto"><span class="play-icon" aria-hidden="true"></span>Scarica su Google Play</a>
+          <a class="button button-secondary" href="https://nico8777.github.io/trova-auto-demo/">Prova la demo web</a>
+        </div>
+        <a class="inline-link" href="#privacy">Informativa sulla privacy</a>
+      </div>
+
+      <div class="preview" aria-label="Schermate di Trova Auto">
+        <div class="preview-stage">
+          <div class="map" aria-hidden="true">
+            <div class="map-road road-main"></div>
+            <div class="map-road road-cross"></div>
+            <div class="map-park"></div>
+            <div class="map-route"></div>
+          </div>
+          <span class="parking-marker" aria-hidden="true">P</span>
+          <div class="phone">
+            <a id="screenshot-link" href="assets/parcheggio.webp" aria-label="Apri la schermata del parcheggio a dimensione intera">
+              <img id="screenshot" src="assets/parcheggio.webp" width="738" height="1600" alt="Schermata principale di Trova Auto con fotocamera e comandi di parcheggio" fetchpriority="high">
+            </a>
+          </div>
+        </div>
+        <div class="preview-footer">
+          <div class="preview-controls" role="group" aria-label="Scegli una schermata" hidden>
+            <button type="button" data-screen="parcheggio" data-alt="Schermata principale di Trova Auto con fotocamera e comandi di parcheggio" data-open-label="Apri la schermata del parcheggio a dimensione intera" aria-pressed="true">Parcheggio</button>
+            <button type="button" data-screen="parchimetro" data-alt="Dialogo per impostare la durata del parchimetro" data-open-label="Apri la schermata del parchimetro a dimensione intera" aria-pressed="false">Parchimetro</button>
+            <button type="button" data-screen="condivisione" data-alt="Opzioni Android per condividere le foto del parcheggio" data-open-label="Apri la schermata della condivisione a dimensione intera" aria-pressed="false">Condivisione</button>
+          </div>
+          <p id="screen-status" class="sr-only" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features wrap" id="funzioni" aria-labelledby="titolo-funzioni">
+      <h2 id="titolo-funzioni">Dal parcheggio al ritorno</h2>
+      <div class="features-grid">
+        <article class="feature">
+          <span class="feature-icon feature-camera" aria-hidden="true"><i></i></span>
+          <h3>Salva il posto</h3>
+          <p>Abbina una foto al punto GPS. Ritrovi le posizioni salvate nello storico e puoi condividere foto e link di Maps.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon feature-location" aria-hidden="true"><i></i></span>
+          <h3>Segui il percorso</h3>
+          <p>Apri la navigazione a piedi o in auto per raggiungere il punto in cui hai parcheggiato.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon feature-timer" aria-hidden="true"><i></i></span>
+          <h3>Imposta il parchimetro</h3>
+          <p>Scegli una durata da 1 a 12 ore. Ricevi un promemoria 10 minuti prima e un avviso alla scadenza.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="privacy wrap" id="privacy" aria-labelledby="titolo-privacy">
+      <div>
+        <h2 id="titolo-privacy">Informativa sulla privacy</h2>
+        <p>Scegli la lingua in cui leggere l’informativa di Trova Auto.</p>
+      </div>
+      <nav aria-label="Lingua dell’informativa">
+        <a href="privacy-it.html" hreflang="it"><span>IT</span> Italiano</a>
+        <a href="privacy-en.html" hreflang="en" lang="en"><span>EN</span> English</a>
+        <a href="privacy-de.html" hreflang="de" lang="de"><span>DE</span> Deutsch</a>
+      </nav>
+    </section>
+
+    <section class="support wrap" id="contatti" aria-labelledby="titolo-contatti">
+      <div>
+        <h2 id="titolo-contatti">Hai bisogno di aiuto?</h2>
+        <p>Per domande o problemi con Trova Auto, scrivi all’assistenza.</p>
+      </div>
+      <a class="button button-secondary" href="mailto:trovaauto.assistenza@gmail.com">Contatta l’assistenza</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Trova Auto · Sviluppata da Nicola La Mattina</span>
+      <nav aria-label="Collegamenti al portfolio e allo sviluppatore">
+        <a href="https://nico8777.github.io/">Portfolio</a>
+        <a href="mailto:lamattinanicola20@gmail.com">Contatto sviluppatore</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
